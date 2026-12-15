@@ -1,0 +1,11 @@
+{
+  "release": {
+    "version": "0.5.3",
+    "code": null,
+    "size": 33751888,
+    "sha256": "1a03ef9311891bad5d798090860581a3373631b8c698a84674e825b0501a4829",
+    "signature": "FNuqzj44xBQQ8ykjQIqpsej3HUde7Pc9b8H9xi7+Jzx7y94dcWDgonf8z1jErK598lOq4c1qpLJVYOGVeeWapzx/BWqZVrM5sh6cfNXn3CsghvprDxMhKUhHB4e5Ihvsow6kGjYuANGbQuvHZZgeF+UYJ8dK2TRQvBFx48BHrlPk9xH7dZ3CGTgAxGikJcgBVGYHzVBoN9eAnuGuwxe3/M5S5cZkkgLKsTQ0zr1Tpw0sqoRRZrdO5IIpOLTVKt5kUBUh+m/Fcm0ztIW3T8cnokMeujQCyij0zyA13Z9BNCjEw0xMVlnF/ahtEIfDlKDHhSW/z80wrbL8cKWw65oE3YdE0MnTk+JZpW9OwgzuzcRNq/Uk5RlQtvs9wdg1QSwtu9P75mG9DK13R2aDZ+K5GtzVtdR9GW1IKd2b5YkEEnUnVLHnPRAjtmjd1/IxC/fflQ05LxSONiVpG8mdLyn2yp+3O5ZzSV/PEogCtD1Ogj7okySgYOa48ckKaLfnFprR",
+    "asset_id": "882947282",
+    "notes": "EmiDesk 0.5.3\n\n- 正式站模式優先從 GitHub 檢查與下載，連線失敗時使用已登入的雲端備援。狀態列和系統匣可手動檢查。\n- 更新 Reolink 圖示，預約狀態改為「待排期」。\n- 支援下載進度、更新包驗證及確認後安裝並重啟。"
+  }
+}
